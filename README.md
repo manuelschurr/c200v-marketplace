@@ -23,6 +23,7 @@ To update later: `/plugin marketplace update c200v-marketplace`.
 | [`professional-twin`](https://github.com/manuelschurr/professional-twin) | `manuelschurr/professional-twin` | Build and use a personal repository of your professional self — identity, history, values, direction — so Claude can help you apply for jobs, prep for interviews, and reflect on your career. |
 | [`tutor`](https://github.com/manuelschurr/tutor) | `manuelschurr/tutor` | A personal adaptive learning plugin. Create a custom course on any topic and study it through guided, expert-tutor-style sessions inside Claude Code. |
 | [`running-coach`](https://github.com/manuelschurr/running-coach) | `manuelschurr/running-coach` | A personal running coach: pull intervals.icu data, diagnose your fitness arc, find races near you, build training plans calibrated to current fitness, and author + push structured single-metric pace workouts to your intervals.icu calendar — plus manage your workout-template library. |
+| [`product-research`](https://github.com/manuelschurr/product-research) | `manuelschurr/product-research` (private) | Product research for physical things to buy. A wide sweep of the options, field reports from owners over shop copy, live price and stock checked on shop pages, and connection checks for parts that must fit a build. |
 
 Install any plugin with:
 

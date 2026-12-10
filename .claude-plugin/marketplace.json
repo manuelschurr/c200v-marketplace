@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "A personal marketplace of Claude Code plugins by Manuel Schurr.",
-    "version": "2.2.0"
+    "version": "2.3.0"
   },
   "plugins": [
     {
@@ -35,6 +35,16 @@
         "url": "https://github.com/manuelschurr/running-coach.git"
       },
       "description": "A personal running coach: pull intervals.icu data, diagnose your fitness arc, find races near you, build training plans calibrated to current fitness, and author + push structured single-metric pace workouts to your intervals.icu calendar — plus manage your workout-template library.",
+      "version": "0.2.0",
+      "strict": true
+    },
+    {
+      "name": "product-research",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/manuelschurr/product-research.git"
+      },
+      "description": "Product research for physical things to buy. A wide sweep of the options, field reports from owners over shop copy, live price and stock checked on shop pages, and connection checks for parts that must fit a build.",
       "version": "0.2.0",
       "strict": true
     }
