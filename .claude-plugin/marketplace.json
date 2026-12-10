@@ -45,7 +45,7 @@
         "url": "https://github.com/manuelschurr/product-research.git"
       },
       "description": "Product research for physical things to buy. A wide sweep of the options, field reports from owners over shop copy, live price and stock checked on shop pages, and connection checks for parts that must fit a build.",
-      "version": "0.5.1",
+      "version": "0.5.2",
       "strict": true
     }
   ]
